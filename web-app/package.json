@@ -1,0 +1,13 @@
+{
+  "name": "samer-ai-signal-radar-web",
+  "version": "1.0.0",
+  "description": "Standalone full-stack web trading signals command center (Frontend + Node.js Backend) converted from Samer AI mobile app.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/engine.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
