@@ -68,8 +68,6 @@ import com.example.ui.theme.BullishGreen
 import com.example.ui.theme.CardDark
 import com.example.ui.theme.EmeraldTeal
 import com.example.ui.theme.GoldAccent
-import com.example.ui.theme.HoloBlue
-import com.example.ui.theme.HoloBlueDeep
 import com.example.ui.theme.HudTagTextStyle
 import com.example.ui.theme.NeutralAmber
 import com.example.ui.theme.NumericTextStyle
